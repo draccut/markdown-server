@@ -1,0 +1,24 @@
+[package]
+name = "markdown-server"
+version = "1.2.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4"
+pulldown-cmark = "0.13"
+percent-encoding = "2.3"
+html-escape = "0.3.1"
+mime = "0.3"
+tokio = { version = "1", features = ["full"] }
+libc = "0.2"
+quick-xml = { version = "0.42", features = ["serialize"] }
+nix = { version = "0.31", features = ["socket", "uio", "user", "fs"] }
+users = "0.11"
+time = "0.3.55"
+
+[features]
+default = [ "theme-dark-blue" ]
+theme-light-modern = []
+theme-black-white  = []
+theme-dark-blue    = []
+theme-green-black  = []

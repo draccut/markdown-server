@@ -1,0 +1,9 @@
+host = 127.0.0.1
+port = 3038
+
+# path of folder to render
+md_files = md
+
+# title of server
+title = markdown-server
+
